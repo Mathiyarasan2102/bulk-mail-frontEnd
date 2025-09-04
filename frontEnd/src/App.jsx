@@ -51,7 +51,7 @@ function App() {
 
   function send() {
     setStatus(true);
-    axios.post('https://bulk-mail-backend-oqka.onrender.com', { msg: msg, emailList: emailList, subject: subject })
+    axios.post(`https://bulk-mail-backend-oqka.onrender.com/sendmail`, { msg: msg, emailList: emailList, subject: subject })
       .then(function (data) {
         if (data.data === true) {
           alert("Email sent successfully");
